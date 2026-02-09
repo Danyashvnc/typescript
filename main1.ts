@@ -19,12 +19,12 @@ class Visa {
 
   
     constructor() {
-        const countries = ["Арстоцка", "Колечия", "Орбистан"];
+        const countries = ["Германия", "Сирия", "Пакистан"];
         const randomIndex = Math.floor(Math.random() * countries.length);
         
         this.country = countries[randomIndex];
         this.isValid = Math.random() >= 0.5;
-        this.year = Math.floor(Math.random() * (2051 - 2000)) + 2000; // от 2000 до 2050
+        this.year = Math.floor(Math.random() * (2051 - 2000)) + 2000; 
     }
 
     public showInfo(): void {

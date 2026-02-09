@@ -1,10 +1,10 @@
 var Visa = /** @class */ (function () {
     function Visa() {
-        var countries = ["Арстоцка", "Колечия", "Орбистан"];
+        var countries = ["Германия", "Сирия", "Пакистан"];
         var randomIndex = Math.floor(Math.random() * countries.length);
         this.country = countries[randomIndex];
-        this.isValid = Math.random() >= 0.5; // true или false
-        this.year = Math.floor(Math.random() * (2051 - 2000)) + 2000; // от 2000 до 2050
+        this.isValid = Math.random() >= 0.5;
+        this.year = Math.floor(Math.random() * (2051 - 2000)) + 2000;
     }
     Visa.prototype.getCountry = function () {
         return this.country;
@@ -15,7 +15,6 @@ var Visa = /** @class */ (function () {
     Visa.prototype.getYear = function () {
         return this.year;
     };
-
     Visa.prototype.showInfo = function () {
         console.log("\u0421\u0442\u0440\u0430\u043D\u0430: ".concat(this.country));
         console.log("\u0412\u0430\u043B\u0438\u0434\u043D\u043E\u0441\u0442\u044C: ".concat(this.isValid));
